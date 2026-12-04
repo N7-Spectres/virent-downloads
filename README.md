@@ -18,16 +18,20 @@ Public downloads and in-app updates for Virent testers on Windows and Android.
 
 **Already set up on Windows?** Open Virent’s Windows tray menu and choose **Send to phone**. On Android, go to **Settings → Phone → Scan from computer**, scan the QR code, and enter the six-digit code shown on your PC.
 
-## 3. Add pictures or voice (optional)
+## 3. Connect Kindroid Apps (optional)
 
 1. Open the settings gear in **Kindroid Apps**, or go to **Profile → Apps & API → Your own coding tools**. Copy your **Apps key** starting with `kk_`. One Apps key works for both apps.
-2. Open **Settings → Apps & voice** in Virent 0.8.0 (or **App connections** in newer builds). Open **Kindroid Apps key**, paste the key, and save.
+2. In Virent 0.9.0, open **Settings → App connections → Kindroid Apps key**, paste the key, and save. In Virent 0.8.0, open **Settings → Apps & voice**.
 3. In the **Kindroid App Library**, search for the app name below and choose the listing by **N7Spectres**. Open the app, approve it, and attach the same Kin under **Settings → Kins**.
 
 | Search for | Finish setup |
 | --- | --- |
 | **Virent Image Studio** | Open the [picture app listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=3a46a184aaaf4caa83bed6cd840f8483). Older installed copies and the picture app card in Virent 0.8.0 may say **Daydream**. In its panel, choose **Enable Virent connection**. If Virent asks for an address, copy it from **Settings → Permissions**, then paste it on the picture app card in Virent. |
 | **Virent Voice** | Open the [Virent Voice listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=66d6bfe4358348b49b9bc045d559d326). Copy its **Listen** address from the app settings and paste it on the Virent Voice card in Virent. |
+| **Virent Snapshots** | Open the [Virent Snapshots listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=880abdb9b1f94ccab988332cc8f65ce3), attach the same Kin, and open **Pictures** in Virent. The shared Apps key is enough. |
+| **Virent Mind** | Open the [Virent Mind listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=84f00a8284f64f3e89b28e5785914ab1), attach the same Kin, and open **Journals → Reflections** in Virent to see reflections you chose to share. The shared Apps key is enough. |
+
+Weather animations remain a private Windows preview.
 
 Select **Save**. Try **Create image** from the avatar menu or **Listen** on a new chat reply. Keep your keys and app addresses private.
 
