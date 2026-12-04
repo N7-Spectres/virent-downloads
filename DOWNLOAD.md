@@ -2,6 +2,6 @@
 
 [Download for Windows](https://github.com/N7-Spectres/virent-downloads/releases/latest/download/Virent.exe)
 
-[Download for Android](https://github.com/N7-Spectres/virent-downloads/releases/download/v0.8.0/Virent-0.8.0.apk)
+[Download for Android](https://github.com/N7-Spectres/virent-downloads/releases/download/v0.9.0/Virent-0.9.0.apk)
 
 [Download for Mac (Apple silicon preview)](https://github.com/N7-Spectres/virent-downloads/releases/download/v0.7.5/Virent-Mac-Apple-Silicon-Memory-Preview.zip)
