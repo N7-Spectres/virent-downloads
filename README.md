@@ -26,7 +26,7 @@ Public downloads and in-app updates for Virent testers on Windows and Android.
 
 | Search for | Finish setup |
 | --- | --- |
-| **Daydream** | Open the [picture app listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=3a46a184aaaf4caa83bed6cd840f8483). Some installed copies show **Virent Image Studio**. In its panel, choose **Enable Virent connection**. If Virent asks for an address, copy it from **Settings → Permissions**, then paste it on the picture app card in Virent. |
+| **Virent Image Studio** | Open the [picture app listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=3a46a184aaaf4caa83bed6cd840f8483). Older installed copies and the picture app card in Virent 0.8.0 may say **Daydream**. In its panel, choose **Enable Virent connection**. If Virent asks for an address, copy it from **Settings → Permissions**, then paste it on the picture app card in Virent. |
 | **Virent Voice** | Open the [Virent Voice listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=66d6bfe4358348b49b9bc045d559d326). Copy its **Listen** address from the app settings and paste it on the Virent Voice card in Virent. |
 
 Select **Save**. Try **Create image** from the avatar menu or **Listen** on a new chat reply. Keep your keys and app addresses private.
