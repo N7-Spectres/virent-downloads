@@ -20,11 +20,16 @@ Public downloads and in-app updates for Virent testers on Windows and Android.
 
 ## 3. Add pictures or voice (optional)
 
-1. In Kindroid, go to **Profile → Preferences → API & Integrations → Your own coding tools**. Copy the **Apps key** that starts with `kk_`.
-2. In Virent, go to **Settings → Apps & voice** and choose **Paste Apps key**. You use the same Apps key for both features.
-3. **Pictures:** Open **Daydream** in Kindroid’s **Apps** tab, allow it, and select your Kin under **Kins**. In the Daydream panel, select **Enable Virent connection**. If Virent asks for an address, use **Daydream → Settings → Permissions → Copy address**, then **Paste address** on Virent’s Daydream card.
-4. **Voice:** Open **Virent Voice** in Kindroid’s **Apps** tab, allow it, and select your Kin under **Kins**. Copy its **Listen** address and choose **Paste address** on Virent’s Voice card.
-5. Select **Save**. Try **Create image** from the avatar’s menu or **Listen** on a new chat reply. Keep your keys and app addresses private.
+1. Open the settings gear in **Kindroid Apps**, or go to **Profile → Apps & API → Your own coding tools**. Copy your **Apps key** starting with `kk_`. One Apps key works for both apps.
+2. Open **Settings → Apps & voice** in Virent 0.8.0 (or **App connections** in newer builds). Open **Kindroid Apps key**, paste the key, and save.
+3. In the **Kindroid App Library**, search for the app name below and choose the listing by **N7Spectres**. Open the app, approve it, and attach the same Kin under **Settings → Kins**.
+
+| Search for | Finish setup |
+| --- | --- |
+| **Daydream** | Open the [picture app listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=3a46a184aaaf4caa83bed6cd840f8483). Some installed copies show **Virent Image Studio**. In its panel, choose **Enable Virent connection**. If Virent asks for an address, copy it from **Settings → Permissions**, then paste it on the picture app card in Virent. |
+| **Virent Voice** | Open the [Virent Voice listing](https://kindroid.ai/v2/workshop?new=1&tab=showcase&listing=66d6bfe4358348b49b9bc045d559d326). Copy its **Listen** address from the app settings and paste it on the Virent Voice card in Virent. |
+
+Select **Save**. Try **Create image** from the avatar menu or **Listen** on a new chat reply. Keep your keys and app addresses private.
 
 ## 4. Get future updates
 
